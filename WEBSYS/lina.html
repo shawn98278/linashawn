@@ -1,0 +1,43 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Shopping Cart System</h1>
+
+  <div class="cart-badge">
+    Cart Items: <span id="cart-count">0</span>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="search-input" placeholder="Search product...">
+  </div>
+
+  <div class="container">
+    <!-- Products will be injected here -->
+    <div class="products" id="product-container"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart">
+      <h2>Shopping Cart</h2>
+      <div id="cart-container">
+        <p>Your cart is empty.</p>
+      </div>
+
+      <div class="total">
+        Total: <span id="cart-total">₱0</span>
+      </div>
+
+      <button class="clear-btn" id="clear-cart">Clear Cart</button>
+      <button class="checkout-btn" id="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
